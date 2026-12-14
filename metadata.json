@@ -1,0 +1,6 @@
+{
+  "name": "Та самая зима",
+  "description": "Интерактивный сайт-новелла «Та самая зима» — спецвыпуск к 17-летию Даши.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
